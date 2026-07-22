@@ -13,7 +13,7 @@ export default function App() {
     <div className="min-h-screen flex flex-col">
       <header className="sticky top-0 z-10 flex justify-between items-center px-8 py-4 border-b border-border bg-white/85 backdrop-blur-md">
         <Link to="/" className="font-bold">
-          Rainier Lesondato
+          Rainier Lesondato II
         </Link>
         <nav>
           <ul className="flex gap-5 flex-wrap list-none m-0 p-0">

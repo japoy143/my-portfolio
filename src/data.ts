@@ -1,3 +1,7 @@
+import citecode from "../src/assets/imgs/citecode.png";
+import wordy from "../src/assets/imgs/wordy.png";
+import doc from "../src/assets/imgs/doc.png";
+
 export type Skill = { name: string; desc: string };
 export type Project = {
   title: string;
@@ -6,6 +10,7 @@ export type Project = {
   outcome: string;
   tools: string[];
   image: string;
+  links?: { label: string; href: string }[];
 };
 export type Service = { title: string; desc: string };
 export type Experience = {
@@ -79,6 +84,57 @@ export const PROJECTS: Project[] = [
     outcome: "Team of 8 agents fully onboarded in one week.",
     tools: ["Tape CRM", "N8n", "Email Campaigns", "JavaScript"],
     image: "",
+  },
+  {
+    title: "Sample Project",
+    client: "Demo App",
+    summary:
+      "A placeholder project used to preview how the showcase card looks with an image, tags, and links.",
+    outcome:
+      "Renders correctly in both the text grid and the image showcase section.",
+    tools: ["React", "TypeScript", "Tailwind"],
+    image: citecode,
+    links: [
+      {
+        label: "View Github",
+        href: "https://github.com/example/sample-project",
+      },
+      { label: "View Site", href: "https://example.com" },
+    ],
+  },
+  {
+    title: "Sample Project",
+    client: "Demo App",
+    summary:
+      "A placeholder project used to preview how the showcase card looks with an image, tags, and links.",
+    outcome:
+      "Renders correctly in both the text grid and the image showcase section.",
+    tools: ["React", "TypeScript", "Tailwind"],
+    image: wordy,
+    links: [
+      {
+        label: "View Github",
+        href: "https://github.com/example/sample-project",
+      },
+      { label: "View Site", href: "https://example.com" },
+    ],
+  },
+  {
+    title: "Sample Project",
+    client: "Demo App",
+    summary:
+      "A placeholder project used to preview how the showcase card looks with an image, tags, and links.",
+    outcome:
+      "Renders correctly in both the text grid and the image showcase section.",
+    tools: ["React", "TypeScript", "Tailwind"],
+    image: doc,
+    links: [
+      {
+        label: "View Github",
+        href: "https://github.com/example/sample-project",
+      },
+      { label: "View Site", href: "https://example.com" },
+    ],
   },
 ];
 
