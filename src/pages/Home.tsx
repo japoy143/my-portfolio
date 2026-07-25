@@ -3,14 +3,13 @@ import { TOOLS, AUTOMATION_SKILLS, ADMIN_SKILLS } from "../data";
 
 const PIPELINE = [
   { label: "New Lead" },
-  { label: "Auto-Qualify" },
+  { label: "AI Screens Lead" },
   { label: "Generate Contract" },
-  { label: "Notify Team" },
+  { label: "Notify & Deliver" },
 ];
 
 const STATS = [
-  { value: "3+", label: "Years in automation" },
-  { value: "10+", label: "Workflows shipped" },
+  { value: "15+", label: "Workflows shipped" },
   { value: "US / UK / AU", label: "Client timezones covered" },
 ];
 
@@ -27,7 +26,7 @@ export default function Home() {
         <p className="text-muted max-w-[58ch] text-[1.05rem] leading-relaxed">
           Currently an Automation Developer at a U.S. real estate company,
           designing workflows that handle document generation, lead
-          qualification, and cross-platform data sync — end to end, with minimal
+          qualification, and cross-platform data sync end to end, with minimal
           manual input.
         </p>
 

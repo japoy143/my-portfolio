@@ -36,14 +36,14 @@ export default function About() {
         </div>
       </div>
 
-      <p className="text-muted max-w-[60ch] mb-10 leading-relaxed">
-        Hi, I'm Rainier — an Automation and CRM Specialist who helps real estate
-        businesses simplify their day-to-day operations. I turn messy
-        spreadsheets, missed follow-ups, and slow paperwork into automated
-        workflows that save time, cut errors, and let teams focus on closing
-        deals and building client relationships. I work remotely with clients
-        across the US, UK, and Australia, and I keep my hours flexible to
-        overlap with yours.
+      <p className="text-muted max-w-[60ch] mb-10 leading-relaxed text-justify">
+        Hi, I'm Rainier an Automation and CRM Specialist who helps real estate
+        businesses simplify their day-to-day operations. I turn scattered CRM
+        data, missed follow-ups, and slow paperwork into automated workflows
+        that save time, cut errors, and let teams focus on closing deals and
+        building client relationships. I work remotely with clients across the
+        US, UK, and Australia, and I keep my hours flexible to overlap with
+        yours.
       </p>
 
       <div className="mb-6">

@@ -9,7 +9,7 @@ export default function Services() {
       </p>
       <h1 className="font-display text-4xl mb-2 text-ink">Services</h1>
       <p className="text-muted max-w-[60ch] mb-10">
-        Practical automation and CRM services built for real estate teams —
+        Practical automation and CRM services built for real estate teams
         delivered remotely, on your timeline.
       </p>
       <div className="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
