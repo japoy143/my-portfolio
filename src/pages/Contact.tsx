@@ -1,8 +1,10 @@
 import { useState } from "react";
+import emailjs from "@emailjs/browser";
 import { CONTACT_LINKS } from "../data";
 
-// Go to https://formspree.io, create a free form, and paste your form ID below.
-const FORM_ENDPOINT = "https://formspree.io/f/YOUR_FORM_ID";
+const SERVICE_ID = "service_ns92yjm";
+const TEMPLATE_ID = "template_ttf2q5c";
+const PUBLIC_KEY = "JDDWB95ARl-lujhk9";
 
 export default function Contact() {
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">(
@@ -13,21 +15,15 @@ export default function Contact() {
     e.preventDefault();
     setStatus("sending");
     const form = e.currentTarget;
-    const data = new FormData(form);
 
     try {
-      const res = await fetch(FORM_ENDPOINT, {
-        method: "POST",
-        body: data,
-        headers: { Accept: "application/json" },
+      await emailjs.sendForm(SERVICE_ID, TEMPLATE_ID, form, {
+        publicKey: PUBLIC_KEY,
       });
-      if (res.ok) {
-        setStatus("sent");
-        form.reset();
-      } else {
-        setStatus("error");
-      }
-    } catch {
+      setStatus("sent");
+      form.reset();
+    } catch (err) {
+      console.log(err);
       setStatus("error");
     }
   }
@@ -93,7 +89,6 @@ export default function Contact() {
               Thanks — your message has been sent!
             </p>
           )}
-
           {status === "error" && (
             <p className="text-sm text-red-600 -mt-1">
               Something went wrong. Please try again or email me directly.

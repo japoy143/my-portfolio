@@ -17,7 +17,7 @@ export default function Experience() {
             <div className="text-muted text-xs">{e.period}</div>
             <h2 className="text-xl mt-1 mb-0.5">{e.role}</h2>
             <p className="text-accent mt-1 mb-2">{e.company}</p>
-            <p className="text-muted">{e.desc}</p>
+            <p className="text-muted text-justify">{e.desc}</p>
           </div>
         ))}
       </div>

@@ -13,7 +13,7 @@ export default function Projects() {
       </p>
 
       {listOnly.length > 0 && (
-        <div className="grid gap-4 grid-cols-[repeat(auto-fill,minmax(260px,1fr))]">
+        <div className="grid gap-4 grid-cols-[repeat(auto-fill,minmax(260px,1fr))] text-justify">
           {listOnly.map((p) => (
             <article
               key={p.title}
@@ -65,7 +65,7 @@ export default function Projects() {
             </p>
           </div>
 
-          <div className="grid gap-6 grid-cols-1 lg:grid-cols-2">
+          <div className="grid gap-6 grid-cols-1 lg:grid-cols-2 text-justify">
             {showcased.map((p) => (
               <article
                 key={p.title}
