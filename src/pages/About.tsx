@@ -2,7 +2,6 @@ import { useState } from "react";
 import { SKILLS } from "../data";
 import me from "../../src/assets/imgs/me.png";
 
-// Put your photo at: public/profile.jpg (or change the path below)
 const PROFILE_IMAGE = me;
 const INITIALS = "RL";
 
@@ -11,44 +10,57 @@ export default function About() {
 
   return (
     <section>
-      <div className="flex items-center gap-7 mb-8 flex-wrap">
+      <div className="flex flex-col sm:flex-row items-center sm:items-start gap-6 mb-10 text-center sm:text-left">
         {!imgError ? (
           <img
             src={PROFILE_IMAGE}
             alt="Rainier Lesondato"
-            className="w-30 h-30 rounded-full object-cover object-top border-2 border-border bg-card relative top-2 shrink-0"
+            className="w-28 h-28 md:w-32 md:h-32 rounded-full object-cover object-top border-2 border-border bg-card shrink-0"
             onError={() => setImgError(true)}
           />
         ) : (
-          <div className="w-30 h-30 rounded-full bg-accent-soft text-accent flex items-center justify-center text-3xl font-bold relative top-2 shrink-0">
+          <div className="w-28 h-28 md:w-32 md:h-32 rounded-full bg-accent-soft text-accent flex items-center justify-center text-3xl font-display font-bold shrink-0">
             {INITIALS}
           </div>
         )}
         <div>
-          <h1 className="text-4xl mb-1">About</h1>
+          <p className="font-mono text-xs text-accent tracking-wide mb-2">
+            ABOUT ME
+          </p>
+          <h1 className="font-display text-4xl mb-1 text-ink">
+            Rainier Lesondato II
+          </h1>
           <p className="text-muted m-0">
-            Automation & CRM specialist, real estate focus
+            Automation & CRM specialist, real estate focus · Remote-first
           </p>
         </div>
       </div>
 
-      <p className="text-muted max-w-[60ch] mb-8 text-justify">
-        Hi, I'm Rainier! I'm an Automation and CRM Specialist who helps real
-        estate businesses simplify their day-to-day operations. I love turning
-        messy spreadsheets, missed follow-ups, and time consuming paperwork into
-        smooth, automated workflows that save time, reduce errors, and help
-        teams focus on what matters most closing more deals and building better
-        client relationships.
+      <p className="text-muted max-w-[60ch] mb-10 leading-relaxed">
+        Hi, I'm Rainier — an Automation and CRM Specialist who helps real estate
+        businesses simplify their day-to-day operations. I turn messy
+        spreadsheets, missed follow-ups, and slow paperwork into automated
+        workflows that save time, cut errors, and let teams focus on closing
+        deals and building client relationships. I work remotely with clients
+        across the US, UK, and Australia, and I keep my hours flexible to
+        overlap with yours.
       </p>
 
-      <h2 className="text-xl mt-8 mb-4">Skills & Tools</h2>
-      <div className="grid gap-4 grid-cols-[repeat(auto-fill,minmax(260px,1fr))]">
+      <div className="mb-6">
+        <h2 className="font-display text-2xl mb-1 text-ink">Skills & Tools</h2>
+        <p className="text-muted max-w-[60ch]">
+          What I reach for when building out an automation.
+        </p>
+      </div>
+      <div className="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
         {SKILLS.map((s) => (
           <article
             key={s.name}
             className="bg-card border border-border rounded-xl p-5"
           >
-            <h3 className="text-base font-semibold mb-2">{s.name}</h3>
+            <h3 className="font-display text-base font-semibold mb-2 text-ink">
+              {s.name}
+            </h3>
             <p className="text-muted text-sm leading-relaxed">{s.desc}</p>
           </article>
         ))}

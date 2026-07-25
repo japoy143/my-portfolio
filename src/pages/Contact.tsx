@@ -30,9 +30,17 @@ export default function Contact() {
 
   return (
     <section>
-      <h1 className="text-4xl mb-2">Contact</h1>
-      <p className="text-muted max-w-[60ch] mb-8">
+      <p className="font-mono text-xs text-accent tracking-wide mb-2">
+        GET IN TOUCH
+      </p>
+      <h1 className="font-display text-4xl mb-2 text-ink">Contact</h1>
+      <p className="text-muted max-w-[60ch] mb-2">
         Have a workflow to automate or a CRM to clean up? Let's talk.
+      </p>
+      <p className="text-muted text-sm max-w-[60ch] mb-10 flex items-center gap-2">
+        <span className="w-2 h-2 rounded-full bg-teal inline-block shrink-0" />
+        Based in the Philippines (GMT+8) · Typically replies within 24 hours ·
+        Comfortable overlapping with US, UK, and AU hours
       </p>
 
       <div className="grid grid-cols-1 md:grid-cols-[1.1fr_0.9fr] gap-10 items-start">
@@ -79,13 +87,13 @@ export default function Contact() {
           <button
             type="submit"
             disabled={status === "sending"}
-            className="bg-accent text-white px-5 py-2.5 rounded-lg text-sm font-semibold hover:opacity-90 disabled:opacity-60"
+            className="bg-accent text-white px-5 py-3 rounded-lg text-sm font-semibold hover:opacity-90 disabled:opacity-60"
           >
             {status === "sending" ? "Sending..." : "Send message"}
           </button>
 
           {status === "sent" && (
-            <p className="text-sm text-green-600 -mt-1">
+            <p className="text-sm text-teal -mt-1">
               Thanks — your message has been sent!
             </p>
           )}

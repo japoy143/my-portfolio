@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 export default function NotFound() {
   return (
     <section>
-      <h1 className="text-4xl mb-2">404</h1>
+      <h1 className="font-display text-4xl mb-2 text-ink">404</h1>
       <p className="text-muted max-w-[60ch] mb-8">That page doesn't exist.</p>
       <Link
         to="/"

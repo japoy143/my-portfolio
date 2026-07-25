@@ -20,6 +20,60 @@ export type Experience = {
   desc: string;
 };
 
+export const TOOLS = [
+  "HTML",
+  "CSS",
+  "JavaScript",
+  "Python",
+  "React",
+  "n8n",
+  "Go High Level",
+  "Zapier",
+  "Tape App",
+  "Zoho",
+  "VAPI",
+  "Twilio",
+  "WhatsApp",
+  "Make.com",
+  "Square Payment",
+];
+
+export const AUTOMATION_SKILLS = [
+  {
+    title: "Workflow Automation",
+    desc: "Design and maintain automation workflows for document processing — PDF generation, data population, document merging, and API integrations using n8n and Make.com.",
+  },
+  {
+    title: "System Optimization",
+    desc: "Audit existing business workflows to improve reliability, cut manual steps, and keep data in sync across every connected system.",
+  },
+  {
+    title: "Data Validation & Formatting",
+    desc: "Write JavaScript functions that validate, transform, and standardize data before it reaches your APIs and automations — fewer errors, cleaner records.",
+  },
+  {
+    title: "Data Scraping",
+    desc: "Build web scraping pipelines with Playwright and JavaScript that collect, monitor, and report on data, with screenshots for auditing.",
+  },
+  {
+    title: "Software Development",
+    desc: "Build responsive web and mobile apps that integrate REST APIs, databases, authentication, and automation services to solve real business problems.",
+  },
+  {
+    title: "Data Cleaning",
+    desc: "Remove duplicates and invalid entries, strip HTML, and standardize phone numbers and emails so your data is accurate and usable.",
+  },
+];
+
+export const ADMIN_SKILLS = [
+  "CRM Management",
+  "Data Entry",
+  "Formatting & Sorting Data",
+  "File Organization & Cloud Management",
+  "Online Research & Report Generation",
+  "Campaigns",
+];
+
 export const PROJECTS: Project[] = [
   {
     title: "Lead-to-Contract Automation",
@@ -134,7 +188,7 @@ export const PROJECTS: Project[] = [
 export const SERVICES: Service[] = [
   {
     title: "CRM Setup & Management",
-    desc: "Full CRM configuration in Tape or Zoho pipeline stages, contact fields, team permissions, and automation rules built around how your team actually sells.",
+    desc: "Full CRM configuration in Tape or Zoho — pipeline stages, contact fields, team permissions, and automation rules built around how your team actually sells.",
   },
   {
     title: "Workflow Automation",
@@ -146,15 +200,15 @@ export const SERVICES: Service[] = [
   },
   {
     title: "Communication Automation",
-    desc: "Automated WhatsApp, SMS, and voice follow-ups via Twilio and Vapi triggered by pipeline events at every stage.",
+    desc: "Automated WhatsApp, SMS, and voice follow-ups via Twilio and Vapi, triggered by pipeline events at every stage.",
   },
   {
     title: "Document Workflow",
-    desc: "Automated document generation and e-signature workflows using CRM data, with seamless integration into Zoho Sign and DocuSign.",
+    desc: "Automated document generation and e-signature workflows using CRM data, integrated with Zoho Sign and DocuSign.",
   },
   {
     title: "AI Voice Agents",
-    desc: "Vapi powered voice bots that qualify leads, answer common questions, and push results back into your CRM running 24/7 without an agent on the line.",
+    desc: "Vapi-powered voice bots that qualify leads, answer common questions, and push results back into your CRM — running 24/7 without an agent on the line.",
   },
   {
     title: "Website Development",
@@ -235,7 +289,7 @@ export const SKILLS: Skill[] = [
     desc: "Implementing SMS, voice, and communication workflows through APIs.",
   },
   {
-    name: "Whatsapp",
+    name: "WhatsApp",
     desc: "Automating WhatsApp messaging and customer communication workflows.",
   },
   {
@@ -248,7 +302,7 @@ export const SKILLS: Skill[] = [
   },
   {
     name: "Make.com",
-    desc: "Building webhook driven automations, including PDF generation, filling, and merging.",
+    desc: "Building webhook-driven automations, including PDF generation, filling, and merging.",
   },
   {
     name: "Go High Level",
@@ -273,13 +327,13 @@ export const EXPERIENCE: Experience[] = [
   {
     role: "Automation Developer",
     company: "Sleepy Oak System LLC (Real Estate)",
-    period: "2025-Current",
-    desc: "Designing and maintaining workflow automations to streamline document processing including automating PDF generation, filling, and merging using webhooks in n8n. Managing and optimizing automations within the Tape app for seamless data flow across systems, using JavaScript to format and validate data before it passes through webhooks, and cleaning lead data in Excel (removing HTML markup, standardizing phone numbers and emails).",
+    period: "2025 – Current",
+    desc: "Designing and maintaining workflow automations to streamline document processing, including automating PDF generation, filling, and merging using webhooks in n8n. Managing and optimizing automations within the Tape app for seamless data flow across systems, using JavaScript to format and validate data before it passes through webhooks, and cleaning lead data in Excel (removing HTML markup, standardizing phone numbers and emails).",
   },
   {
     role: "Freelance Developer",
     company: "Local Clients",
-    period: "2023–2024",
+    period: "2023 – 2024",
     desc: "Developed custom websites and mobile applications tailored to clients' business needs, helping them streamline processes and establish a strong online presence.",
   },
   {
