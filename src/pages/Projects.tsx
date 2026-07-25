@@ -13,7 +13,7 @@ export default function Projects() {
       </p>
 
       {listOnly.length > 0 && (
-        <div className="grid gap-4 grid-cols-[repeat(auto-fill,minmax(260px,1fr))] text-justify">
+        <div className="grid gap-4 grid-cols-[repeat(auto-fill,minmax(260px,1fr))]">
           {listOnly.map((p) => (
             <article
               key={p.title}
@@ -21,8 +21,10 @@ export default function Projects() {
             >
               <h3 className="text-base font-semibold mb-2">{p.title}</h3>
               <p className="text-accent text-sm mb-2">{p.client}</p>
-              <p className="text-muted text-sm leading-relaxed">{p.summary}</p>
-              <p className="text-muted text-sm leading-relaxed mt-3">
+              <p className="text-muted text-sm leading-relaxed text-justify">
+                {p.summary}
+              </p>
+              <p className="text-muted text-sm leading-relaxed mt-3 text-justify">
                 <strong className="text-neutral-900">Outcome:</strong>{" "}
                 {p.outcome}
               </p>
@@ -65,7 +67,7 @@ export default function Projects() {
             </p>
           </div>
 
-          <div className="grid gap-6 grid-cols-1 lg:grid-cols-2 text-justify">
+          <div className="grid gap-6 grid-cols-1 lg:grid-cols-2">
             {showcased.map((p) => (
               <article
                 key={p.title}
@@ -79,7 +81,7 @@ export default function Projects() {
                 <div className="p-6 flex flex-col flex-1">
                   <p className="text-accent text-sm mb-1">{p.client}</p>
                   <h3 className="text-lg font-semibold mb-2">{p.title}</h3>
-                  <p className="text-muted text-sm leading-relaxed flex-1">
+                  <p className="text-muted text-sm leading-relaxed flex-1 text-justify">
                     {p.summary}
                   </p>
                   <div className="flex flex-wrap gap-1.5 mt-4">

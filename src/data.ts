@@ -101,7 +101,7 @@ export const PROJECTS: Project[] = [
     title: "Student QR Attendance System",
     client: "Local Client",
     summary:
-      "Developed a cross-platform student attendance application using Flutter that enables event organizers to verify attendance by scanning QR codes. The app supports both online and offline operation by caching attendance data locally and synchronizing with Supabase when an internet connection is available.",
+      "Developed a student attendance application using Flutter that enables event organizers to verify attendance by scanning QR codes. The app supports both online and offline operation by caching attendance data locally and synchronizing with Supabase when an internet connection is available.",
     outcome:
       "Streamlined the attendance process by providing fast QR-based check-ins, reducing manual record-keeping, and ensuring reliable data collection even without an internet connection.",
     tools: ["Flutter", "Dart", "Hive", "Supabase"],
@@ -172,7 +172,7 @@ export const SERVICES: Service[] = [
 
 export const CONTACT_LINKS = [
   {
-    icon: "✉",
+    icon: "📧",
     label: "rainierlesondatoii@gmail.com",
     href: "mailto:rainierlesondatoii@gmail.com",
   },

@@ -21,19 +21,27 @@ const TOOLS = [
 const AUTOMATION_SKILLS = [
   {
     title: "Workflow Automation",
-    desc: "Design and maintain automations that streamline document processing including PDF generation, filling, and merging via webhooks in Make.com.",
+    desc: "Design and maintain automation workflows that streamline document processing, including PDF generation, data population, document merging, and API integrations using n8n and Make.com.",
   },
   {
     title: "System Optimization",
-    desc: "Manage and optimize automations inside the Tape app, ensuring seamless data flow across connected systems.",
+    desc: "Analyze and optimize existing business workflows to improve reliability, reduce manual tasks, and ensure seamless data synchronization across connected systems.",
   },
   {
     title: "Data Validation & Formatting",
-    desc: "Use JavaScript to properly format and validate data before passing it through webhooks, keeping automations reliable.",
+    desc: "Develop JavaScript functions to validate, transform, and standardize data before it is processed by APIs and automation workflows, reducing errors and improving data quality.",
+  },
+  {
+    title: "Data Scraping",
+    desc: "Build automated web scraping solutions using Playwright and JavaScript to collect, monitor, and process data from web applications while generating reports and screenshots for auditing purposes.",
+  },
+  {
+    title: "Software Development",
+    desc: "Develop responsive web and mobile applications using modern frameworks, integrating REST APIs, databases, authentication, and automation services to solve real-world business problems.",
   },
   {
     title: "Data Cleaning",
-    desc: "Clean and sanitize lead information in Excel removing HTML markup and standardizing phone numbers and emails for accuracy.",
+    desc: "Clean, normalize, and organize datasets by removing invalid or duplicate entries, stripping HTML content, and standardizing phone numbers, email addresses, and other records for improved accuracy.",
   },
 ];
 
@@ -65,6 +73,7 @@ export default function Home() {
           {[
             "Automation",
             "Workflow Design",
+            "Software Development",
             "Data Cleaning",
             "Virtual Assistance",
           ].map((t) => (
