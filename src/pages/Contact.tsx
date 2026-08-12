@@ -1,29 +1,51 @@
 import { useState } from "react";
-import emailjs from "@emailjs/browser";
 import { CONTACT_LINKS } from "../data";
-
-const SERVICE_ID = "service_ns92yjm";
-const TEMPLATE_ID = "template_ttf2q5c";
-const PUBLIC_KEY = "JDDWB95ARl-lujhk9";
 
 export default function Contact() {
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">(
     "idle",
   );
+  const tapeUrl = import.meta.env.VITE_TAPE_URL;
+
+  const [name, setName] = useState<string>("");
+  const [email, setEmail] = useState<string>("");
+  const [message, setMessage] = useState<string>("");
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setStatus("sending");
     const form = e.currentTarget;
 
+    if (!tapeUrl) {
+      console.error("Tape URL is not configured");
+      setStatus("error");
+      return;
+    }
+
     try {
-      await emailjs.sendForm(SERVICE_ID, TEMPLATE_ID, form, {
-        publicKey: PUBLIC_KEY,
+      const payload = {
+        name: name,
+        email: email,
+        message: message,
+      };
+
+      const data = JSON.stringify(payload);
+      const response = await fetch(tapeUrl, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: data,
       });
+
+      if (!response.ok) {
+        throw new Error(`Request failed: ${response.status}`);
+      }
+
       setStatus("sent");
       form.reset();
     } catch (err) {
-      console.log(err);
+      console.error(err);
       setStatus("error");
     }
   }
@@ -53,6 +75,8 @@ export default function Contact() {
               id="name"
               name="name"
               type="text"
+              value={name}
+              onChange={(e) => setName(e.target.value)}
               required
               className="p-3 rounded-lg border border-border bg-card focus:outline-none focus:border-accent"
             />
@@ -66,6 +90,8 @@ export default function Contact() {
               id="email"
               name="email"
               type="email"
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
               required
               className="p-3 rounded-lg border border-border bg-card focus:outline-none focus:border-accent"
             />
@@ -78,6 +104,8 @@ export default function Contact() {
             <textarea
               id="message"
               name="message"
+              value={message}
+              onChange={(e) => setMessage(e.target.value)}
               rows={5}
               required
               className="p-3 rounded-lg border border-border bg-card focus:outline-none focus:border-accent resize-y"
