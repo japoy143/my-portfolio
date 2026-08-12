@@ -5,7 +5,6 @@ export default function Contact() {
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">(
     "idle",
   );
-  const tapeUrl = import.meta.env.VITE_TAPE_URL;
 
   const [name, setName] = useState<string>("");
   const [email, setEmail] = useState<string>("");
@@ -16,26 +15,11 @@ export default function Contact() {
     setStatus("sending");
     const form = e.currentTarget;
 
-    if (!tapeUrl) {
-      console.error("Tape URL is not configured");
-      setStatus("error");
-      return;
-    }
-
     try {
-      const payload = {
-        name: name,
-        email: email,
-        message: message,
-      };
-
-      const data = JSON.stringify(payload);
-      const response = await fetch(tapeUrl, {
+      const response = await fetch("/api/contact", {
         method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: data,
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name, email, message }),
       });
 
       if (!response.ok) {
